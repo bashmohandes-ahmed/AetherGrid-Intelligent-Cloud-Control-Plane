@@ -1,0 +1,9 @@
+{
+  "name": "aethergrid-cloud-control-plane",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive multi-region cloud reliability and privacy control plane demo",
+  "scripts": {
+    "start": "python3 -m http.server 8080"
+  }
+}
